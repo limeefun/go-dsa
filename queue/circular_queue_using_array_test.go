@@ -8,10 +8,10 @@ import (
 /*
 TestCircularQueue tests solution(s) with the following signature and problem description:
 
-	func (queue *CircularQueue) enqueue(n int) error
+	func (queue *CircularQueue) enqueue(n int)
 	func (queue *CircularQueue) dequeue() (int, error)
 
-Given a size, implement a circular queue using a slice.
+Given a positive size, implement a circular queue using a slice.
 
 A circular queue also called a ring buffer is different from a normal queue in that
 the last element is connected to the first element.
